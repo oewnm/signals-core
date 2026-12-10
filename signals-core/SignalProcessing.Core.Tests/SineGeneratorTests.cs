@@ -24,6 +24,18 @@ namespace SignalProcessing.Core.Tests
             Assert.Equal(0f, signal.Data[2], 1e-6f);
         }
 
+        [Fact]
+        public void Generate_WithNullSampling_ThrowsArgumentNullException()
+        {
+            var generator = new SineGenerator(
+                period: 1,
+                phase: 0,
+                amplitude: 1);
+
+            Assert.Throws<ArgumentNullException>(
+                () => generator.Generate(null));
+        }
+
         [Theory]
         [InlineData(0)]
         [InlineData(-1)]

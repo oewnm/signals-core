@@ -47,6 +47,17 @@ namespace SignalProcessing.Core.Tests
             Assert.Equal(signal1.Data, signal2.Data);
         }
 
+        [Fact]
+        public void Generate_WithNullSampling_ThrowsArgumentNullException()
+        {
+            var generator = new NoiseGenerator(
+                range: 1,
+                randomFactory: () => new Random(42));
+
+            Assert.Throws<ArgumentNullException>(
+                () => generator.Generate(null));
+        }
+
         [Theory]
         [InlineData(-1)]
         public void Constructor_WithNegativeRange_ThrowsException(

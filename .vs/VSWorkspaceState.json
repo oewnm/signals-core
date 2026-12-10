@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\signals-core",
+    "\\signals-core\\SignalProcessing.Core",
+    "\\signals-core\\SignalProcessing.Core.Tests",
+    "\\signals-generator-app",
+    "\\signals-generator-app\\SignalGenerator.App"
+  ],
+  "SelectedNode": "\\signals-core\\SignalProcessing.Core.Tests\\SingleChannelSignalTests.cs",
+  "PreviewInSolutionExplorer": false
+}

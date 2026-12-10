@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12315.225
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalProcessing.Core", "SignalProcessing.Core\SignalProcessing.Core.csproj", "{B228FC01-1E49-40B7-A363-337127EC2AA7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SignalProcessing.Core.Tests", "SignalProcessing.Core.Tests\SignalProcessing.Core.Tests.csproj", "{EF67DBD1-8949-4ED5-BD26-58E0F77B05B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B228FC01-1E49-40B7-A363-337127EC2AA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B228FC01-1E49-40B7-A363-337127EC2AA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B228FC01-1E49-40B7-A363-337127EC2AA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B228FC01-1E49-40B7-A363-337127EC2AA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF67DBD1-8949-4ED5-BD26-58E0F77B05B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF67DBD1-8949-4ED5-BD26-58E0F77B05B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF67DBD1-8949-4ED5-BD26-58E0F77B05B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF67DBD1-8949-4ED5-BD26-58E0F77B05B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {322FE928-36C8-460A-8CBC-82B5B8CECCF9}
+	EndGlobalSection
+EndGlobal

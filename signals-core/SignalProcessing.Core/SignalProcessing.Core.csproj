@@ -46,6 +46,7 @@
     <Compile Include="ISignalGenerator.cs" />
     <Compile Include="LineGenerator.cs" />
     <Compile Include="LineParameters.cs" />
+    <Compile Include="MarkerDetectedEventArgs.cs" />
     <Compile Include="NoiseGenerator.cs" />
     <Compile Include="NoiseParameters.cs" />
     <Compile Include="OfflineFilter.cs" />
@@ -64,6 +65,7 @@
     <Compile Include="SingleChannelSignal.cs" />
     <Compile Include="SingleChannelSignalReader.cs" />
     <Compile Include="SingleChannelSignalWriter.cs" />
+    <Compile Include="ThresholdAnalyzer.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

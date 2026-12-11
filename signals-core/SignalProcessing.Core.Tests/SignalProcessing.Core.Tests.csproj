@@ -83,19 +83,25 @@
     <Compile Include="AssertSignal.cs" />
     <Compile Include="CircularBufferTests.cs" />
     <Compile Include="LineGeneratorTests.cs" />
+    <Compile Include="MarkerCounterTests.cs" />
+    <Compile Include="MarkerDetectedEventArgsTests.cs" />
+    <Compile Include="MarkerDirectionCounterTests.cs" />
     <Compile Include="NoiseGeneratorTests.cs" />
     <Compile Include="OfflineFilterTests.cs" />
     <Compile Include="OnlineFilterTests.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="ResamplerTests.cs" />
     <Compile Include="SamplingParametersTests.cs" />
+    <Compile Include="SignalAnalysisResultTests.cs" />
     <Compile Include="SignalGeneratorFactoryTests.cs" />
+    <Compile Include="SignalMarkerTests.cs" />
     <Compile Include="SignalOperationsTests.cs" />
     <Compile Include="SineGeneratorTests.cs" />
     <Compile Include="SingleChannelRangeAnalyzerTests.cs" />
     <Compile Include="SingleChannelSignalReaderTests.cs" />
     <Compile Include="SingleChannelSignalTests.cs" />
     <Compile Include="SingleChannelSignalWriterTests.cs" />
+    <Compile Include="ThresholdAnalyzerTests.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

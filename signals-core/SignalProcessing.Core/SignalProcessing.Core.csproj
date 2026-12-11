@@ -46,7 +46,9 @@
     <Compile Include="ISignalGenerator.cs" />
     <Compile Include="LineGenerator.cs" />
     <Compile Include="LineParameters.cs" />
+    <Compile Include="MarkerCounter.cs" />
     <Compile Include="MarkerDetectedEventArgs.cs" />
+    <Compile Include="MarkerDirectionCounter.cs" />
     <Compile Include="NoiseGenerator.cs" />
     <Compile Include="NoiseParameters.cs" />
     <Compile Include="OfflineFilter.cs" />

@@ -54,7 +54,9 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Resampler.cs" />
     <Compile Include="SamplingParameters.cs" />
+    <Compile Include="SignalAnalysisResult.cs" />
     <Compile Include="SignalGeneratorFactory.cs" />
+    <Compile Include="SignalMarker.cs" />
     <Compile Include="SignalOperations.cs" />
     <Compile Include="SineGenerator.cs" />
     <Compile Include="SineParameters.cs" />
